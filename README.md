@@ -2,14 +2,31 @@
 
 # Pradyumna R N
 
-### AI & Data Science Engineer · Bengaluru, India
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;pause=900&amp;color=3ECF8E&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=AI+%26+Data+Science+Engineer;32.4M+order+lines+analysed;Live+API+pipelines+%26+dashboards;Open+to+DS+%2F+ML+internships" width="620" alt="AI & Data Science Engineer · 32.4M order lines analysed · Live API pipelines & dashboards · Open to DS/ML internships" />
 
 *I turn messy data into decisions — live API pipelines, SQL over tens of millions of rows, and dashboards people can actually interrogate.*
 
-Open to **Data Science / ML internships**.  
-[**Portfolio**](https://pradyumna-rn.github.io/) · [**LinkedIn**](https://www.linkedin.com/in/pradyumna-r-n-a44522358) · [**Email**](mailto:PradyumnaRN04@gmail.com)
+<a href="https://pradyumna-rn.github.io/"><img src="https://img.shields.io/badge/Portfolio-pradyumna--rn.github.io-3ECF8E?style=flat-square&amp;logo=googlechrome&amp;logoColor=0B1510" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/pradyumna-r-n-a44522358"><img src="https://img.shields.io/badge/LinkedIn-Pradyumna_R_N-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:PradyumnaRN04@gmail.com"><img src="https://img.shields.io/badge/Email-Click_to_mail-F0B84B?style=flat-square&amp;logo=gmail&amp;logoColor=0B1510" alt="Email" /></a>
 
 </div>
+
+| Order lines analysed | Monthly installs modelled | F1 seasons covered | Public repositories |
+|:--:|:--:|:--:|:--:|
+| **32.4M** | **1.24B** | **75** | **10** |
+
+---
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pradyumna-RN/Pradyumna-RN/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pradyumna-RN/Pradyumna-RN/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation eating through my GitHub contribution graph" src="https://raw.githubusercontent.com/Pradyumna-RN/Pradyumna-RN/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<sub>Auto-generated every 12 hours by GitHub Actions ([snake.yml](https://github.com/Pradyumna-RN/Pradyumna-RN/blob/main/.github/workflows/snake.yml)) from my contribution graph.</sub>
 
 ---
 
@@ -54,12 +71,9 @@ Open to **Data Science / ML internships**.
 
 **Tools:** Git & GitHub · Jupyter · VS Code · MySQL
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,javascript,html,css,mysql,git,github,vscode,jupyter&amp;theme=dark" alt="Python, JavaScript, HTML, CSS, MySQL, Git, GitHub, VS Code and Jupyter" />
+</div>
 
 ---
 
