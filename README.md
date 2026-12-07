@@ -12,10 +12,6 @@
 
 </div>
 
-| Order lines analysed | Monthly installs modelled | F1 seasons covered | Public repositories |
-|:--:|:--:|:--:|:--:|
-| **32.4M** | **1.24B** | **75** | **10** |
-
 ---
 
 ## Featured work
