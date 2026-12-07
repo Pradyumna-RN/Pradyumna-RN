@@ -18,18 +18,6 @@
 
 ---
 
-## Contribution activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pradyumna-RN/Pradyumna-RN/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pradyumna-RN/Pradyumna-RN/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake animation eating through my GitHub contribution graph" src="https://raw.githubusercontent.com/Pradyumna-RN/Pradyumna-RN/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<sub>Auto-generated every 12 hours by GitHub Actions ([snake.yml](https://github.com/Pradyumna-RN/Pradyumna-RN/blob/main/.github/workflows/snake.yml)) from my contribution graph.</sub>
-
----
-
 ## Featured work
 
 ### [Quick-Commerce Assortment & Basket Intelligence](https://github.com/Pradyumna-RN/Quick-Commerce-Assortment-Basket-Intelligence)
