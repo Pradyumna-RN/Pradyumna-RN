@@ -2,7 +2,7 @@
 
 # Pradyumna R N
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;pause=900&amp;color=3ECF8E&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=AI+%26+Data+Science+Engineer;32.4M+order+lines+analysed;Live+API+pipelines+%26+dashboards;Open+to+DS+%2F+ML+internships" width="620" alt="AI & Data Science Engineer · 32.4M order lines analysed · Live API pipelines & dashboards · Open to DS/ML internships" />
+### AI & Data Science Engineer · Bengaluru, India
 
 *I turn messy data into decisions — live API pipelines, SQL over tens of millions of rows, and dashboards people can actually interrogate.*
 
