@@ -2,36 +2,47 @@
 
 # Pradyumna R N
 
-### AI & Data Science Engineer · Bengaluru, India
+**AI & Data Science Engineer**  
+Bengaluru, India
 
-*I turn messy data into decisions — live API pipelines, SQL over tens of millions of rows, and dashboards people can actually interrogate.*
+I turn messy data into clear decisions.
 
-<a href="https://pradyumna-rn.github.io/"><img src="https://img.shields.io/badge/Portfolio-pradyumna--rn.github.io-3ECF8E?style=flat-square&amp;logo=googlechrome&amp;logoColor=0B1510" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/pradyumna-r-n-a44522358"><img src="https://img.shields.io/badge/LinkedIn-Pradyumna_R_N-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:PradyumnaRN04@gmail.com"><img src="https://img.shields.io/badge/Email-Click_to_mail-F0B84B?style=flat-square&amp;logo=gmail&amp;logoColor=0B1510" alt="Email" /></a>
+[Portfolio](https://pradyumna-rn.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/pradyumna-r-n-a44522358) &nbsp;·&nbsp; [Email](mailto:PradyumnaRN04@gmail.com)
 
 </div>
 
+<br>
+
+I build end-to-end analyses — live API pipelines, SQL over tens of millions of rows, and dashboards people can actually interrogate. I also build ML tools for sign language, web security, and document extraction.
+
+**Open to Data Science / ML internships.**
+
 ---
 
-## Featured work
+## Selected work
 
 ### [Quick-Commerce Assortment & Basket Intelligence](https://github.com/Pradyumna-RN/Quick-Commerce-Assortment-Basket-Intelligence)
-**What should a dark store stock, delist and bundle?** DuckDB warehouse over **3.21M orders / 32.4M order lines**, with an interactive dashboard.
+*What should a dark store stock, delist, and bundle when shelf space is finite?*
 
-- **9.1% of SKUs (4,538 of 49,677) generate 80% of demand** — the long tail eats shelf space and picker time
-- Baskets don't grow with loyalty (~10.1 items, flat); **repeat share climbs 34.7% → 79.2%**
-- Produce anchors baskets (74.9% penetration); strongest bundles are use-case bundles (berries at 23.1× lift)
+Built a DuckDB warehouse over **3.21M orders / 32.4M order lines**, then shipped an interactive dashboard with clear recommendations.
+
+- **9.1% of SKUs (4,538 of 49,677) generate 80% of demand** — the long tail consumes shelf space and picker time.
+- **Loyalty shows up as repeat share, not bigger baskets** — basket size stays flat (~10.1 items) while repeat share climbs 34.7% to 79.2% by order 21+.
+- **Produce (74.9%) and dairy (67.7%) anchor baskets**; pantry drives traffic without loyalty (34.7% reorder).
 
 ### [AI Tooling 2026 — Attention vs. Adoption](https://github.com/Pradyumna-RN/AI-Tooling-2026-Attention-vs.-Adoption)
-**Should you pick an AI stack by GitHub stars? No.** Live ingestion from the GitHub, npm and PyPI APIs across 24 tools (**1.24B monthly installs** modeled), scoring attention, adoption and maintenance separately.
+*Should you pick an AI stack by GitHub stars, or by actual installs?*
 
-- Two SDKs absorb **68% of all installs**; the most-starred frameworks are often not the most used
-- The **hype gap** (attention − adoption) exposes tools that are talked about far more than installed
-- Pipeline responses are cached, so the analysis is reproducible
+Live ingestion from GitHub, npm, and PyPI across 24 tools (**1.24B monthly installs** modelled), with attention, adoption, and maintenance scored separately.
+
+- **Two SDKs absorb 68% of all installs**; some of the most-starred frameworks barely register.
+- **The hype gap is the signal** — AutoGen (+58) is talked about far more than it is installed; OpenAI SDK (−58) is the opposite.
+- **Reproducible by design** — API responses are cached.
 
 ### [Formula 1 Analysis, 1950–2024](https://github.com/Pradyumna-RN/F1-analysis-1950-to-2024)
-75 seasons of drivers, constructors and circuits in one refreshable Power BI model — 14 source tables (races, results, standings, lap times, pit stops, qualifying), documented data model, interactive filters.
+*Seven decades of drivers, constructors, and circuits in one explorable model.*
+
+A refreshable Power BI report across **75 seasons** and 14 source tables (races, results, standings, lap times, pit stops, qualifying), with documented model notes and interactive filters.
 
 ---
 
@@ -39,25 +50,24 @@
 
 | Project | What it does |
 |---|---|
-| [Sign Language Recognition](https://github.com/Pradyumna-RN/SignLanguageRecongnition) | Real-time sign-language gestures → English text (with speech output); SHAP/LIME explainability |
-| [Web Vulnerability Scanner](https://github.com/Pradyumna-RN/WebVulnerabilityScanner) | Crawls web apps; tests for SQLi, XSS & IDOR; PDF/JSON reports with remediation — Team GIGA_NINJAS, Global Academy of Technology |
-| [Extract-Tables](https://github.com/Pradyumna-RN/Extract-Tables) | Scanned PDFs → searchable PDFs (OCR) → tables & metadata as JSON (Camelot) |
-| [Health Anomaly](https://github.com/Pradyumna-RN/Health-anomaly) | Isolation Forest over health vitals (HR, BP, respiration, SpO₂); flags and plots anomalous rows |
-| [Image Quality Checker](https://github.com/Pradyumna-RN/Image-quality-checker) | Sharp / Moderate / Blurry classification from Laplacian variance |
+| [Sign Language Recognition](https://github.com/Pradyumna-RN/SignLanguageRecongnition) | Real-time sign-language gestures to English text, with speech output and SHAP/LIME explainability. |
+| [Web Vulnerability Scanner](https://github.com/Pradyumna-RN/WebVulnerabilityScanner) | Crawls web apps, tests for SQLi/XSS/IDOR, and produces PDF/JSON remediation reports. Team GIGA_NINJAS, Global Academy of Technology. |
+| [Extract-Tables](https://github.com/Pradyumna-RN/Extract-Tables) | OCRs scanned PDFs into searchable documents, then extracts tables and metadata to structured JSON. |
+| [Health Anomaly](https://github.com/Pradyumna-RN/Health-anomaly) | Flags anomalous health-log rows (HR, BP, respiration, SpO₂) with Isolation Forest and plots the results. |
+| [Image Quality Checker](https://github.com/Pradyumna-RN/Image-quality-checker) | Classifies images as Sharp, Moderate, or Blurry from Laplacian variance. |
 
 ---
 
-## Stack
+## Skills
 
-**Languages:** Python · SQL · C · JavaScript · HTML & CSS
+**Languages**  
+Python, SQL, C, JavaScript, HTML & CSS
 
-**Data & ML:** DuckDB · Power BI · pandas · NumPy · matplotlib · scikit-learn · SHAP / LIME · market-basket & Pareto analysis
+**Data & ML**  
+DuckDB, Power BI, pandas, NumPy, matplotlib, scikit-learn, SHAP/LIME, market-basket and Pareto analysis
 
-**Tools:** Git & GitHub · Jupyter · VS Code · MySQL
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css,mysql,git,github,vscode,jupyter&amp;theme=dark" alt="Python, JavaScript, HTML, CSS, MySQL, Git, GitHub, VS Code and Jupyter" />
-</div>
+**Tools**  
+Git, GitHub, Jupyter Notebook, VS Code, MySQL, REST APIs
 
 ---
 
@@ -70,13 +80,10 @@
 
 ---
 
-## Find me
+## Contact
 
-- **Portfolio:** https://pradyumna-rn.github.io/
-- **LinkedIn:** [linkedin.com/in/pradyumna-r-n-a44522358](https://www.linkedin.com/in/pradyumna-r-n-a44522358)
-- **Email:** PradyumnaRN04@gmail.com
-- **Based in:** Bengaluru, Karnataka, India
+- Portfolio: [pradyumna-rn.github.io](https://pradyumna-rn.github.io/)
+- LinkedIn: [linkedin.com/in/pradyumna-r-n-a44522358](https://www.linkedin.com/in/pradyumna-r-n-a44522358)
+- Email: [PradyumnaRN04@gmail.com](mailto:PradyumnaRN04@gmail.com)
 
-<div align="center">
-<sub>Every number above comes from a repo on this profile — please clone, run, and check my working.</sub>
-</div>
+<sub>Every number above comes from a public repo on this profile.</sub>
