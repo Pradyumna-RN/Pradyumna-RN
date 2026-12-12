@@ -12,8 +12,6 @@ I'm **Pradyumna R N**, an Artificial Intelligence & Data Science engineer. I bui
 
 A 32-million-row warehouse analysis, a live tooling-adoption pipeline, a 75-season sports model, a delivery-policy simulation, and an Excel workbook fed by live air-quality data. Each ships with its method, caveats, and recommendations written down — not just a chart.
 
-<sub>01 · Data analytics · DuckDB SQL</sub>
-
 ### [Quick-Commerce Assortment & Basket Intelligence](https://github.com/Pradyumna-RN/Quick-Commerce-Assortment-Basket-Intelligence)
 
 *What should a dark store stock, delist, and bundle when shelf space is finite?*
@@ -25,10 +23,6 @@ Order lines **32.4M** · SKUs making 80% of demand **9.1%** · Produce basket pe
 - **Produce (74.9%) and dairy (67.7%) anchor baskets**; pantry drives traffic without loyalty (34.7% reorder).
 
 <sub>3.21M orders · 206k customers · Pareto, lift & lifecycle analysis · Interactive dashboard</sub>
-
-[Read the findings →](https://github.com/Pradyumna-RN/Quick-Commerce-Assortment-Basket-Intelligence)
-
-<sub>02 · Data pipeline · APIs</sub>
 
 ### [AI Tooling 2026 — Attention vs. Adoption](https://github.com/Pradyumna-RN/AI-Tooling-2026-Attention-vs.-Adoption)
 
@@ -42,10 +36,6 @@ Monthly installs modelled **1.24B** · Tools tracked, 3 live APIs **24** · Inst
 
 <sub>24 tools · 1.62M stars · Percentile scoring · Explicit limitations</sub>
 
-[Explore the pipeline →](https://github.com/Pradyumna-RN/AI-Tooling-2026-Attention-vs.-Adoption)
-
-<sub>03 · BI · Power BI</sub>
-
 ### [Formula 1 Analysis, 1950–2024](https://github.com/Pradyumna-RN/F1-analysis-1950-to-2024)
 
 *Seven decades of drivers, constructors, and circuits in one explorable model.*
@@ -57,10 +47,6 @@ Seasons covered **1950–2024** · Races in the model **1,125** · Drivers in th
 - **Documented data model** — model and measure review notes kept in the repo, not in someone's head.
 
 <sub>75 seasons · Power BI report (.pbix) · Refreshable from the dataset folder</sub>
-
-[Open the report →](https://github.com/Pradyumna-RN/F1-analysis-1950-to-2024)
-
-<sub>04 · Data analytics · Live Streamlit app</sub>
 
 ### [Olist Delivery Promise Optimization](https://github.com/Pradyumna-RN/olist-delivery-promise)
 
@@ -74,10 +60,6 @@ Delivered orders analysed **95,344** · Orders arriving late **6.7%** · 1–2�
 
 <sub>99,441 orders · DuckDB → statsmodels → Streamlit · Policy simulation with a temporal holdout</sub>
 
-[Open the live app →](https://delivery-promise-optimization-olist-e-commerce-epc3zbxvtpzumin.streamlit.app/)
-
-<sub>05 · Excel · Live API refresh</sub>
-
 ### [India City Air Quality Monitor](https://github.com/Pradyumna-RN/excel-air-quality-monitor-india)
 
 *Where should clean-air attention go, and at which hours, when the data changes every hour?*
@@ -89,8 +71,6 @@ Cities tracked **5** · Kolkata average PM2.5 **145.3 µg/m³** · City-hours ab
 - **Weather links are city-specific and screening-only** — Delhi correlates +0.64 with humidity and −0.46 with wind; Kolkata −0.77 with temperature. One week of hourly, autocorrelated, modelled data.
 
 <sub>5 cities · 960 observed city-hours · Excel + Power Query M · CAMS / Open-Meteo API</sub>
-
-[Open the workbook →](https://github.com/Pradyumna-RN/excel-air-quality-monitor-india)
 
 ---
 
