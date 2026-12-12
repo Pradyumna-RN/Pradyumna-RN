@@ -28,11 +28,11 @@ Order lines **32.4M** · SKUs making 80% of demand **9.1%** · Produce basket pe
 
 *If you're choosing an AI stack, should you follow GitHub stars or actual installs?*
 
-Monthly installs modelled **1.24B** · Tools tracked, 3 live APIs **24** · Installs in the top 2 SDKs **68%** · Hype-gap range **−58 to +58**
+Monthly installs modelled **1.26B** · Tools tracked, 3 live APIs **24** · Installs in the top 2 SDKs **68%** · Hype-gap range **−73 to +72**
 
 - **Stars mislead.** Two SDKs absorb 68% of monthly installs across 24 tools, while some of the most-starred frameworks barely register.
 - **Live pipeline, not a handed-out CSV** — GitHub REST, npm, and PyPI stats pulled, cached, and scored for attention, adoption, and maintenance separately.
-- **The hype gap is the signal:** AutoGen (+58) is talked about far more than it is installed; OpenAI SDK (−58) is the opposite.
+- **The hype gap is the signal:** AutoGen (+72) is talked about far more than it is installed; OpenAI SDK (−73) is the opposite.
 
 <sub>24 tools · 1.62M stars · Percentile scoring · Explicit limitations</sub>
 
