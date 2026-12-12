@@ -40,7 +40,7 @@ Monthly installs modelled **1.26B** · Tools tracked, 3 live APIs **24** · Inst
 
 *Seven decades of drivers, constructors, and circuits in one explorable model.*
 
-Seasons covered **1950–2024** · Races in the model **1,125** · Drivers in the model **861** · Source tables **14**
+Seasons covered **1950–2024** · Races in the model **1,125** · Drivers in the model **861** · Tables in the model **15**
 
 - **Full relational dataset** — races, results, standings, lap times, pit stops, qualifying, and circuits as Excel source tables.
 - **Driver, constructor, and circuit views** with interactive filters by season, driver, team, and track.
